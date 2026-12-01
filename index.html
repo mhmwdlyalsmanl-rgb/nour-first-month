@@ -4,111 +4,236 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>إلى نور ❤️</title>
+<meta name="theme-color" content="#160b13">
+<title>نونتي ♡ علي</title>
+
 <style>
 *{box-sizing:border-box}
 body{
  margin:0;
  min-height:100vh;
- background:radial-gradient(circle at top,#512039,#170c18 65%,#080609);
- color:#fff;
+ color:white;
  font-family:Tahoma,Arial,sans-serif;
- display:flex;
- align-items:center;
- justify-content:center;
  text-align:center;
  overflow-x:hidden;
+ background:#160b13;
 }
-.container{
- width:90%;
- max-width:430px;
- padding:35px 22px;
- border:1px solid #b77a8c66;
- border-radius:28px;
- background:#ffffff09;
- box-shadow:0 0 45px #e46b9b22;
+.background{
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ background:
+ url("Screenshot_20261118_203108_WhatsApp.jpg")
+ center center/cover no-repeat;
+}
+.background:after{
+ content:"";
+ position:absolute;
+ inset:0;
+ background:linear-gradient(
+ to bottom,
+ #16091477,
+ #160914aa 65%,
+ #100810ee
+ );
+}
+main{
+ position:relative;
+ min-height:100vh;
+ padding:45px 20px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+}
+.tag{
+ color:#ffd2e2;
+ letter-spacing:3px;
+ font-size:12px;
+}
+h1{
+ font-size:48px;
+ color:#ffe0eb;
+ text-shadow:0 0 25px #ff8dbb;
+ margin:25px 0 10px;
+}
+.subtitle{
+ font-size:18px;
+ line-height:2;
+ color:#fff0f5;
+}
+.card{
+ width:100%;
+ max-width:420px;
+ padding:25px 20px;
+ margin-top:25px;
+ border:1px solid #ffffff66;
+ border-radius:25px;
+ background:#260e1d88;
  backdrop-filter:blur(12px);
+ box-shadow:0 0 35px #e66b9633;
 }
-.heart{
- font-size:65px;
- animation:pulse 1.5s infinite;
-}
-h1{color:#f6b5ce;font-size:34px}
-p{color:#f2dce5;line-height:2;font-size:17px}
+h2{color:#ffc2d8}
 button{
- background:linear-gradient(120deg,#a83c68,#e88caf);
- border:0;
- color:white;
- padding:15px 30px;
+ border:1px solid #ffd3e4;
  border-radius:30px;
+ padding:15px 30px;
+ background:linear-gradient(120deg,#9d345e,#e987ad);
+ color:white;
  font-size:17px;
  margin-top:20px;
  cursor:pointer;
+ box-shadow:0 0 20px #ed8db455;
 }
-#message{
+.counter{
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ margin:20px 0;
+}
+.counter div{
+ background:#ffffff16;
+ border:1px solid #ffffff44;
+ padding:13px;
+ border-radius:15px;
+ min-width:80px;
+}
+.counter strong{
+ display:block;
+ font-size:25px;
+ color:#ffd0e0;
+}
+.counter small{font-size:12px}
+#letter{
  display:none;
- margin-top:25px;
- animation:show 1.2s ease;
+ margin-top:20px;
+ line-height:2.1;
+ animation:appear 1s;
 }
-@keyframes pulse{
- 50%{transform:scale(1.18)}
-}
-@keyframes show{
+@keyframes appear{
  from{opacity:0;transform:translateY(20px)}
  to{opacity:1;transform:translateY(0)}
 }
-.heart-bg{
+.heart{
  position:fixed;
- color:#f5a6c5;
- opacity:.35;
- animation:float 7s linear infinite;
+ bottom:-30px;
+ color:#ffb5d0;
  pointer-events:none;
+ animation:float 7s linear forwards;
+ z-index:5;
 }
 @keyframes float{
- from{transform:translateY(100vh) rotate(0)}
- to{transform:translateY(-100vh) rotate(360deg)}
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+footer{
+ margin-top:35px;
+ color:#f4c7d8;
+ font-size:13px;
 }
 </style>
 </head>
+
 <body>
 
-<div class="container">
- <div class="heart">❤️</div>
- <h1>إلى نور</h1>
- <p>في يوم مميز زي ده بدأت حكاية جميلة...</p>
- <p>عدّى أول شهر من حكايتنا يا نوري 🥹</p>
+<div class="background"></div>
 
- <button onclick="openGift()">افتحي هديتك 🎁</button>
+<main>
+ <div class="tag">A ♡ N | OUR FIRST MONTH</div>
 
- <div id="message">
-  <h2 style="color:#f6b5ce">إنتِ حكاية قلبي ❤️</h2>
-  <p>
-   يا نور، يمكن شهر واحد يكون وقت قصير،
-   لكنه بالنسبالي مليان ذكريات جميلة.
-   <br>
-   وجودك في حياتي حاجة غالية عندي،
-   ويا رب تكون دي أول صفحة في حكاية طويلة.
-   <br><br>
-   بحبك يا نور ❤️‍🩹
-   <br>
-   — علي ♡
-  </p>
+ <h1>نونتي ♡</h1>
+
+ <div class="subtitle">
+  أجمل صدفة في حياة علي 🥹
+  <br>
+  حكاية بدأت من شهر ولسه مكملة...
  </div>
-</div>
+
+ <div class="card">
+  <h2>أول شهر لينا ❤️</h2>
+  <p>كل لحظة معاكي ليها حكاية</p>
+
+  <div class="counter">
+   <div>
+    <strong id="days">30</strong>
+    <small>يوم</small>
+   </div>
+   <div>
+    <strong id="hours">00</strong>
+    <small>ساعة</small>
+   </div>
+   <div>
+    <strong id="minutes">00</strong>
+    <small>دقيقة</small>
+   </div>
+  </div>
+
+  <p>من 1 نوفمبر 2026 ❤️</p>
+
+  <button onclick="openGift()">
+   افتحي هديتك يا نونتي 🎁
+  </button>
+
+  <div id="letter">
+   <h2>إلى نونتي ❤️</h2>
+   <p>
+    يا نونتي،<br>
+    النهارده كملنا أول شهر في حكايتنا،
+    وعايز أقولك إن الشهر ده كان من أجمل
+    الشهور بالنسبالي.<br><br>
+
+    يمكن مش بعرف أوصف كل اللي جوايا،
+    بس وجودك في حياتي بيفرق معايا،
+    وكل يوم بيعدّي بيخليني أتمنى
+    نعيش ذكريات أحلى سوا.<br><br>
+
+    إنتِ مش مجرد شخص في حياتي،
+    إنتِ حكاية نفسي أفضل أكتب فيها
+    كل يوم فصل جديد.<br><br>
+
+    بحبك يا نونتي ❤️‍🩹
+    <br><br>
+    **من علي ليكي، بكل الحب** ❤️
+   </p>
+  </div>
+ </div>
+
+ <footer>
+  صُنعت بكل الحب لنونتي
+  <br>
+  𝓐 ♡ N
+ </footer>
+</main>
 
 <script>
 function openGift(){
- document.getElementById("message").style.display="block";
+ document.getElementById("letter").style.display="block";
 }
-for(let i=0;i<15;i++){
- let h=document.createElement("div");
- h.className="heart-bg";
- h.innerHTML="♥";
+
+function update(){
+ const start=new Date(2026,10,1);
+ const diff=Math.max(0,new Date()-start);
+
+ document.getElementById("days").textContent=
+ Math.floor(diff/86400000);
+
+ document.getElementById("hours").textContent=
+ String(Math.floor(diff%86400000/3600000)).padStart(2,"0");
+
+ document.getElementById("minutes").textContent=
+ String(Math.floor(diff%3600000/60000)).padStart(2,"0");
+}
+update();
+setInterval(update,30000);
+
+setInterval(()=>{
+ const h=document.createElement("div");
+ h.className="heart";
+ h.textContent=["♥","♡","❤","✦"][Math.floor(Math.random()*4)];
  h.style.left=Math.random()*100+"%";
- h.style.animationDelay=Math.random()*7+"s";
  h.style.fontSize=(15+Math.random()*20)+"px";
  document.body.appendChild(h);
-}
+ setTimeout(()=>h.remove(),7000);
+},600);
 </script>
 
 </body>
