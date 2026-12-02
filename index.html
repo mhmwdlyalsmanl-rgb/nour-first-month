@@ -3,8 +3,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#160b13">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160914">
 <title>نونتي ♡ علي</title>
 
 <style>
@@ -12,107 +12,119 @@
 body{
  margin:0;
  min-height:100vh;
+ background:#100811;
  color:white;
  font-family:Tahoma,Arial,sans-serif;
  text-align:center;
  overflow-x:hidden;
- background:#160b13;
 }
-.background{
+.bg{
  position:fixed;
  inset:0;
  z-index:-2;
  background:
- url("Screenshot_20261118_203108_WhatsApp.jpg")
- center center/cover no-repeat;
+ url("./Screenshot_20261118_203108_WhatsApp.jpg")
+ center/cover no-repeat;
 }
-.background:after{
+.bg:after{
  content:"";
  position:absolute;
  inset:0;
  background:linear-gradient(
- to bottom,
- #16091477,
- #160914aa 65%,
- #100810ee
+ 180deg,#13091488,#170b18cc 65%,#100811
  );
 }
 main{
- position:relative;
  min-height:100vh;
- padding:45px 20px;
+ padding:45px 18px;
  display:flex;
  flex-direction:column;
  align-items:center;
  justify-content:center;
 }
-.tag{
- color:#ffd2e2;
+.brand{
+ color:#f4c0d4;
  letter-spacing:3px;
- font-size:12px;
+ font-size:13px;
 }
 h1{
- font-size:48px;
- color:#ffe0eb;
- text-shadow:0 0 25px #ff8dbb;
- margin:25px 0 10px;
+ font-size:43px;
+ color:#ffd1e2;
+ text-shadow:0 0 25px #f17ba9;
+ margin:25px 0 8px;
 }
-.subtitle{
- font-size:18px;
- line-height:2;
- color:#fff0f5;
-}
+.subtitle{line-height:2;color:#f8dce8}
 .card{
  width:100%;
- max-width:420px;
+ max-width:440px;
  padding:25px 20px;
  margin-top:25px;
- border:1px solid #ffffff66;
- border-radius:25px;
- background:#260e1d88;
- backdrop-filter:blur(12px);
- box-shadow:0 0 35px #e66b9633;
+ border:1px solid #e7a4c277;
+ border-radius:26px;
+ background:#210e1bc9;
+ backdrop-filter:blur(14px);
+ box-shadow:0 0 45px #d45b8c33;
 }
-h2{color:#ffc2d8}
+h2{color:#ffc5da}
 button{
- border:1px solid #ffd3e4;
+ border:1px solid #ffd3e5;
  border-radius:30px;
- padding:15px 30px;
- background:linear-gradient(120deg,#9d345e,#e987ad);
+ padding:15px 27px;
+ background:linear-gradient(120deg,#96365e,#e88caf);
  color:white;
- font-size:17px;
- margin-top:20px;
+ font-size:16px;
+ margin-top:18px;
  cursor:pointer;
- box-shadow:0 0 20px #ed8db455;
 }
 .counter{
  display:flex;
  justify-content:center;
- gap:12px;
+ gap:10px;
  margin:20px 0;
 }
 .counter div{
- background:#ffffff16;
- border:1px solid #ffffff44;
- padding:13px;
- border-radius:15px;
- min-width:80px;
+ background:#ffffff12;
+ border:1px solid #ffffff33;
+ padding:12px;
+ border-radius:14px;
+ min-width:75px;
 }
 .counter strong{
  display:block;
- font-size:25px;
- color:#ffd0e0;
+ color:#ffd1e2;
+ font-size:24px;
 }
-.counter small{font-size:12px}
+.counter small{font-size:12px;color:#f3d5e1}
+.envelope{
+ font-size:75px;
+ margin:15px;
+ animation:bounce 2s infinite;
+}
+@keyframes bounce{
+ 50%{transform:translateY(-8px)}
+}
 #letter{
  display:none;
- margin-top:20px;
- line-height:2.1;
- animation:appear 1s;
+ text-align:center;
+ line-height:2.2;
+ color:#ffe9f1;
+ margin-top:25px;
+ animation:appear 1.2s ease;
 }
+#letter p{font-size:16px}
 @keyframes appear{
- from{opacity:0;transform:translateY(20px)}
+ from{opacity:0;transform:translateY(25px)}
  to{opacity:1;transform:translateY(0)}
+}
+.signature{
+ color:#ffd0e1;
+ font-size:23px;
+ margin-top:20px;
+}
+footer{
+ margin-top:30px;
+ color:#dcb4c5;
+ font-size:12px;
 }
 .heart{
  position:fixed;
@@ -125,91 +137,93 @@ button{
 @keyframes float{
  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
 }
-footer{
- margin-top:35px;
- color:#f4c7d8;
- font-size:13px;
-}
 </style>
 </head>
 
 <body>
-
-<div class="background"></div>
+<div class="bg"></div>
 
 <main>
- <div class="tag">A ♡ N | OUR FIRST MONTH</div>
+ <div class="brand">A ♡ N · OUR STORY</div>
 
  <h1>نونتي ♡</h1>
-
  <div class="subtitle">
-  أجمل صدفة في حياة علي 🥹
+  أميرة قلب علي 🥹
   <br>
-  حكاية بدأت من شهر ولسه مكملة...
+  حكاية شهر من الحب والذكريات ❤️
  </div>
 
- <div class="card">
-  <h2>أول شهر لينا ❤️</h2>
-  <p>كل لحظة معاكي ليها حكاية</p>
+ <section class="card">
+  <h2>أول شهر لينا</h2>
+  <p>ويا رب تكون دي أول صفحة في حكاية طويلة ❤️</p>
 
   <div class="counter">
-   <div>
-    <strong id="days">30</strong>
-    <small>يوم</small>
-   </div>
-   <div>
-    <strong id="hours">00</strong>
-    <small>ساعة</small>
-   </div>
-   <div>
-    <strong id="minutes">00</strong>
-    <small>دقيقة</small>
-   </div>
+   <div><strong id="days">30</strong><small>يوم</small></div>
+   <div><strong id="hours">00</strong><small>ساعة</small></div>
+   <div><strong id="minutes">00</strong><small>دقيقة</small></div>
   </div>
 
-  <p>من 1 نوفمبر 2026 ❤️</p>
+  <p>من 1 نوفمبر 2026</p>
 
-  <button onclick="openGift()">
-   افتحي هديتك يا نونتي 🎁
+  <div class="envelope">💌</div>
+  <p>في جواب مخصوص ليكي يا نونتي...</p>
+
+  <button onclick="openLetter()">
+   افتحي جوابك يا أميرتي ❤️
   </button>
 
   <div id="letter">
-   <h2>إلى نونتي ❤️</h2>
+   <h2>هيييح يا نونتي 🥹❤️</h2>
+
    <p>
-    يا نونتي،<br>
-    النهارده كملنا أول شهر في حكايتنا،
-    وعايز أقولك إن الشهر ده كان من أجمل
-    الشهور بالنسبالي.<br><br>
+   أحلى طفلة وأجمل زوجة في العالم،
+   وأغلى واحدة على قلبي.
 
-    يمكن مش بعرف أوصف كل اللي جوايا،
-    بس وجودك في حياتي بيفرق معايا،
-    وكل يوم بيعدّي بيخليني أتمنى
-    نعيش ذكريات أحلى سوا.<br><br>
+   <br><br>
 
-    إنتِ مش مجرد شخص في حياتي،
-    إنتِ حكاية نفسي أفضل أكتب فيها
-    كل يوم فصل جديد.<br><br>
+   إنتِ الوحيدة اللي دخلتي قلبي وملكتيه،
+   أميرة قلبي إنتِ ❤️
 
-    بحبك يا نونتي ❤️‍🩹
-    <br><br>
-    **من علي ليكي، بكل الحب** ❤️
+   <br><br>
+
+   وبفرح مووت لما بتغيري عليّا،
+   بحس إني مهم عندك وليّا مكانة في قلبك،
+   وربنا 🥹
+
+   <br><br>
+
+   مش عارف إزاي قبلتي بواحد زيّي،
+   ساعات بحس إني مستاهلش كل الحب ده منك،
+   بس عايزك تعرفي إنك غالية عندي أوي.
+
+   <br><br>
+
+   ومهما حصل، مش هسيبك يا حتة من قلبي. 🥹❤️‍🩹
    </p>
+
+   <div class="signature">
+    من علي لنونتي
+    <br>
+    𝓐 ♡ N
+   </div>
   </div>
- </div>
+ </section>
 
  <footer>
-  صُنعت بكل الحب لنونتي
+  صُنعت بكل الحب لنونتي ❤️
   <br>
-  𝓐 ♡ N
+  01 · 11 · 2026
  </footer>
 </main>
 
 <script>
-function openGift(){
- document.getElementById("letter").style.display="block";
+function openLetter(){
+ const letter=document.getElementById("letter");
+ letter.style.display="block";
+ letter.scrollIntoView({behavior:"smooth",block:"center"});
 }
 
-function update(){
+function updateCounter(){
  const start=new Date(2026,10,1);
  const diff=Math.max(0,new Date()-start);
 
@@ -222,19 +236,18 @@ function update(){
  document.getElementById("minutes").textContent=
  String(Math.floor(diff%3600000/60000)).padStart(2,"0");
 }
-update();
-setInterval(update,30000);
+updateCounter();
+setInterval(updateCounter,30000);
 
 setInterval(()=>{
- const h=document.createElement("div");
+ const h=document.createElement("span");
  h.className="heart";
  h.textContent=["♥","♡","❤","✦"][Math.floor(Math.random()*4)];
  h.style.left=Math.random()*100+"%";
  h.style.fontSize=(15+Math.random()*20)+"px";
  document.body.appendChild(h);
  setTimeout(()=>h.remove(),7000);
-},600);
+},650);
 </script>
-
 </body>
 </html>
